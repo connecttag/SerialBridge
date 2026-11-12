@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جسر السيريال</string>
+    <string name="app_subtitle">جسر نقل المنافذ التسلسلية USB-Serial عبر الشبكة مع دعم WireGuard الاختياري</string>
+    <string name="flavor_badge_direct">اتصال مباشر</string>
+    <string name="flavor_badge_wireguard">مدعوم بـ WIREGUARD</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">لوحة التحكم</string>
+    <string name="tab_config">المنفذ والشبكة</string>
+    <string name="tab_wireguard">WireGuard</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- Hero Status Banner & Actions -->
+    <string name="bridge_state_active">الجسر يعمل الآن</string>
+    <string name="bridge_state_stopped">الجسر متوقف</string>
+    <string name="notif_channel_name">خدمة جسر السيريال</string>
+    <string name="notif_title_running">جسر السيريال نشط</string>
+    <string name="notif_text_status">السيريال: %1$s | الشبكة: %2$s | VPN: %3$s</string>
+    <string name="action_start_bridge">تشغيل الجسر</string>
+    <string name="action_stop_bridge">إيقاف الجسر</string>
+    <string name="action_restart_bridge">إعادة تشغيل</string>
+
+    <!-- KPI Metrics -->
+    <string name="kpi_serial_rx_tx">حركة السيريال</string>
+    <string name="kpi_serial_value">وارد %1$d ب • صادر %2$d ب</string>
+    <string name="kpi_net_rx">وارد الشبكة (RX)</string>
+    <string name="kpi_net_tx">صادر الشبكة (TX)</string>
+    <string name="kpi_bytes_packets">%1$d بايت (%2$d حزمة)</string>
+    <string name="kpi_active_peers">الأطراف المتصلة</string>
+    <string name="kpi_peers_value">%1$d متصل</string>
+    <string name="kpi_endpoint_summary">%1$s • :%2$d</string>
+
+    <!-- VPN / WireGuard Mode Selection -->
+    <string name="section_vpn_mode">وضع الاتصال (WireGuard)</string>
+    <string name="mode_without_wireguard">بدون WireGuard (اتصال شبكي مباشر)</string>
+    <string name="mode_with_wireguard">مع تشغيل نفق WireGuard</string>
+    <string name="vpn_status_label">حالة النفق: %1$s</string>
+    <string name="vpn_status_disabled">معطل (الوضع المباشر)</string>
+    <string name="vpn_status_down">غير متصل</string>
+    <string name="vpn_status_starting">جارٍ الاتصال…</string>
+    <string name="vpn_status_up">متصل (النفق نشط)</string>
+    <string name="vpn_status_failed">فشل (%1$s)</string>
+    <string name="vpn_config_hint">الصق إعدادات WireGuard بصيغة [Interface] و [Peer] (.conf)</string>
+    <string name="vpn_import_conf">استيراد ملف .conf</string>
+    <string name="vpn_generate_keys">توليد زوج مفاتيح</string>
+    <string name="vpn_save_config">حفظ إعدادات النفق</string>
+    <string name="vpn_connect_now">تشغيل النفق</string>
+    <string name="vpn_disconnect_now">إيقاف النفق</string>
+    <string name="vpn_generated_pubkey">المفتاح العام: %1$s</string>
+    <string name="vpn_stats_format">بيانات VPN — استلام: %1$d ك.ب | إرسال: %2$d ك.ب</string>
+
+    <!-- Serial Device Section -->
+    <string name="section_serial_device">منفذ USB-Serial</string>
+    <string name="serial_scan_devices">فحص USB</string>
+    <string name="serial_no_devices">لم يتم العثور على قطعة USB-Serial متصلة. قم بتوصيل كابل OTG للبدء.</string>
+    <string name="serial_device_item">%1$s (VID:%2$d PID:%3$d)</string>
+    <string name="serial_permission_granted">الصلاحية جاهزة</string>
+    <string name="serial_permission_needed">اضغط للاتصال</string>
+    <string name="serial_status_disconnected">غير متصل</string>
+    <string name="serial_status_connecting">جارٍ الاتصال…</string>
+    <string name="serial_status_connected">متصل (%1$s)</string>
+    <string name="serial_status_reconnecting">إعادة الاتصال…</string>
+    <string name="serial_status_error">خطأ في المنفذ</string>
+    <string name="serial_baud_rate">معدل الباود (Baud Rate)</string>
+    <string name="serial_data_bits">بتات البيانات (Data Bits)</string>
+    <string name="data_bits_7">7 بتات</string>
+    <string name="data_bits_8">8 بتات</string>
+    <string name="serial_stop_bits">بتات التوقف (Stop Bits)</string>
+    <string name="serial_parity">التكافؤ (Parity)</string>
+    <string name="serial_flow_signals">إشارات التحكم بالتدفق (DTR / RTS)</string>
+    <string name="serial_dtr">تفعيل إشارة DTR</string>
+    <string name="serial_rts">تفعيل إشارة RTS</string>
+    <string name="parity_none">بدون (None)</string>
+    <string name="parity_odd">فردي (Odd)</string>
+    <string name="parity_even">زوجي (Even)</string>
+    <string name="stop_bits_1">1</string>
+    <string name="stop_bits_1_5">1.5</string>
+    <string name="stop_bits_2">2</string>
+
+    <!-- Network Transport Section -->
+    <string name="section_network_transport">بروتوكول النقل الشبكي</string>
+    <string name="transport_udp">جسر UDP</string>
+    <string name="transport_tcp_server">خادم TCP (Server)</string>
+    <string name="transport_tcp_client">عميل TCP (Client)</string>
+    <string name="field_local_port">منفذ الاستماع المحلي</string>
+    <string name="field_remote_host">عنوان الطرف البعيد (IP / Host)</string>
+    <string name="field_remote_port">منفذ الطرف البعيد</string>
+    <string name="field_auto_start_boot">تشغيل تلقائي عند إقلاع النظام</string>
+    <string name="save_settings">تطبيق وحفظ الإعدادات</string>
+
+    <!-- Flexible Automation & Settings Tab -->
+    <string name="section_automation">التشغيل التلقائي والأتمتة الذكية</string>
+    <string name="section_automation_desc">تحكم بمرونة في متى يبدأ الجسر أو يتصل أو يتوقف تلقائياً</string>
+    <string name="setting_auto_start_boot">التشغيل التلقائي عند إقلاع الهاتف</string>
+    <string name="setting_auto_start_boot_desc">بدء خدمة الجسر في الخلفية تلقائياً فور تشغيل نظام أندرويد</string>
+    <string name="setting_auto_start_launch">التشغيل التلقائي فور فتح التطبيق</string>
+    <string name="setting_auto_start_launch_desc">بدء تشغيل الجسر مباشرة بمجرد فتح واجهة التطبيق</string>
+    <string name="setting_auto_connect_usb">الاتصال التلقائي عند توصيل كابل USB-Serial</string>
+    <string name="setting_auto_connect_usb_desc">فتح المنفذ التسلسلي وبدء النقل تلقائياً عند إدخال قطعة USB</string>
+    <string name="setting_stop_on_usb_detach">إيقاف الجسر تلقائياً عند فصل قطعة USB</string>
+    <string name="setting_stop_on_usb_detach_desc">إنهاء الخدمة الخلفية تلقائياً في حال سحب كابل الـ USB-Serial</string>
+    <string name="setting_auto_connect_wg">تشغيل نفق WireGuard تلقائياً مع الجسر</string>
+    <string name="setting_auto_connect_wg_desc">رفع نفق الـ VPN تلقائياً عند بدء الجسر في وضع WireGuard</string>
+
+    <string name="section_stability_power">استقرار الاتصال والشبكة والطاقة</string>
+    <string name="setting_auto_reconnect">إعادة الاتصال التلقائي عند الانقطاع</string>
+    <string name="setting_auto_reconnect_desc">إعادة المحاولة تلقائياً عند انقطاع السيريال أو خادم TCP البعيد</string>
+    <string name="setting_reconnect_interval">الفاصل الزمني لإعادة المحاولة (ثانية)</string>
+    <string name="setting_connect_timeout">مهلة اتصال TCP بالطرف البعيد (ثانية)</string>
+    <string name="setting_udp_peer_timeout">مهلة جلسة العميل في وضع UDP (ثانية)</string>
+    <string name="setting_buffer_size">حجم مخزن حزم البيانات المؤقت (Buffer)</string>
+    <string name="setting_tcp_nodelay">وضع الاستجابة الفورية لحزم TCP (TCP_NODELAY)</string>
+    <string name="setting_tcp_nodelay_desc">تعطيل التجميع المؤقت لضمان أقل زمن تأخير لبيانات التيليمتري والتحكم</string>
+    <string name="setting_keep_cpu_awake">منع خمول المعالج في الخلفية (WakeLock)</string>
+    <string name="setting_keep_cpu_awake_desc">الحفاظ على نشاط المعالج لضمان استمرار النقل أثناء قفل الشاشة</string>
+    <string name="setting_keep_screen_on">إبقاء الشاشة مضاءة أثناء فتح التطبيق</string>
+    <string name="setting_keep_screen_on_desc">منع انطفاء الشاشة أثناء مراقبة السجلات وحركة البيانات الحية</string>
+
+    <string name="section_appearance_system">الهوية البصرية والنظام</string>
+    <string name="setting_theme_mode">نمط مظهر الواجهة</string>
+    <string name="theme_dark">الداكن التكتيكي</string>
+    <string name="theme_light">الفاتح النقي</string>
+    <string name="theme_system">تلقائي حسب النظام</string>
+    <string name="setting_max_logs">الحد الأقصى لأسطر السجل المحفوظة</string>
+    <string name="action_reset_defaults">إعادة ضبط جميع الإعدادات للافتراضي</string>
+    <string name="msg_settings_reset">تمت استعادة الإعدادات الافتراضية</string>
+    <string name="unit_seconds_format">%1$d ث</string>
+    <string name="unit_bytes_format">%1$d بايت</string>
+    <string name="unit_lines_format">%1$d سطر</string>
+
+    <!-- Statistics & Diagnostics -->
+    <string name="section_diagnostics">وحدة التشخيص وسجل البيانات الحي</string>
+    <string name="stats_serial_bytes">السيريال — استلام: %1$d بايت | إرسال: %2$d بايت</string>
+    <string name="stats_network_bytes">الشبكة — استلام: %1$d بايت (%2$d حزمة) | إرسال: %3$d بايت (%4$d حزمة)</string>
+    <string name="stats_active_clients">الأطراف / العملاء المتصلون: %1$d</string>
+    <string name="clear_logs">مسح السجل</string>
+    <string name="log_empty">لا توجد أحداث مسجلة بعد.</string>
+    <string name="log_udp_bound">بدء استماع UDP على المنفذ %1$d</string>
+    <string name="log_tcp_client_connected">اتصل عميل TCP: %1$s:%2$d</string>
+    <string name="log_tcp_outbound_connected">تم الاتصال عبر TCP بالطرف %1$s:%2$d</string>
+    <string name="msg_settings_saved">تم حفظ الإعدادات</string>
+    <string name="msg_wg_saved">تم حفظ إعدادات WireGuard</string>
+    <string name="msg_wg_invalid">إعدادات WireGuard غير صالحة</string>
+    <string name="msg_vpn_permission_denied">تم رفض صلاحية الـ VPN من قبل المستخدم</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_edit_wg_config">تحرير / استيراد الإعداد</string>
+    <string name="vpn_config_configured">ملف الإعداد محفوظ (%1$d حرف)</string>
+    <string name="vpn_config_empty">لم يتم ضبط ملف إعداد WireGuard بعد</string>
+    <string name="serial_summary_signals">إشارة DTR: %1$s | إشارة RTS: %2$s</string>
+    <string name="state_on">مفعّل</string>
+    <string name="state_off">معطّل</string>
+    <string name="log_udp_peer_learned">[UDP] تم اكتشاف وإضافة طرف جديد تلقائياً: %1$s:%2$d (الأطراف النشطة: %3$d)</string>
+    <string name="log_watchdog_serial_recovered">[المراقب الذاتي] إعادة ربط منفذ USB-Serial تلقائياً (%1$s)…</string>
+    <string name="setting_udp_auto_learn">الاكتشاف التلقائي المتعدد لأطراف UDP (Multi-Client)</string>
+    <string name="setting_udp_auto_learn_desc">بث بيانات السيريال تلقائياً لجميع الأجهزة ضمن شبكة WireGuard أو الشبكة المحلية بمجرد إرسالها لأول حزمة</string>
+    <string name="setting_connection_watchdog">المراقب الذاتي للاتصال (إصلاح تلقائي للسيريال والشبكة)</string>
+    <string name="setting_connection_watchdog_desc">فحص دوري لمنفذ USB-Serial وإعادة وصله تلقائياً في حال انقطاعه أثناء عمل الجسر</string>
+    <string name="action_copy">نسخ</string>
+    <string name="msg_copied_clipboard">تم النسخ إلى الحافظة</string>
+    <string name="action_backup_restore_json">تصدير / استيراد ملف الإعداد الكامل (JSON)</string>
+    <string name="backup_sheet_title">نسخ احتياطي واستعادة شاملة للإعدادات (JSON)</string>
+    <string name="backup_sheet_desc">انسخ كود JSON للاحتفاظ بنسخة احتياطية شاملة لإعدادات السيريال والشبكة وWireGuard، أو الصق ملفاً لاستعادته فوراً.</string>
+    <string name="action_copy_json">نسخ JSON</string>
+    <string name="action_import_json">استعادة وتطبيق</string>
+    <string name="msg_json_imported">تمت استعادة ملف إعدادات الجسر بنجاح</string>
+    <string name="msg_json_invalid">صيغة ملف JSON غير صالحة</string>
+    <string name="net_local_lan_ip">عنوان الهاتف على الشبكة المحلية: %1$s</string>
+    <string name="net_wg_tunnel_ip">عنوان الهاتف في نفق WireGuard: %1$s</string>
+    <string name="net_none_placeholder">—</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">جسر السيريال (مباشر)</string>
+    <string name="app_subtitle">جسر نقل المنافذ التسلسلية USB-Serial عبر الشبكة (نسخة بدون WireGuard)</string>
+</resources>

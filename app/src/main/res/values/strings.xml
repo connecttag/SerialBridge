@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Serial Bridge</string>
+    <string name="app_subtitle">Universal USB-Serial Network Bridge &amp; Optional WireGuard</string>
+    <string name="flavor_badge_direct">DIRECT</string>
+    <string name="flavor_badge_wireguard">WIREGUARD VPN</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_dashboard">Dashboard</string>
+    <string name="tab_config">Port &amp; Net</string>
+    <string name="tab_wireguard">WireGuard</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Hero Status Banner & Actions -->
+    <string name="bridge_state_active">BRIDGE RUNNING</string>
+    <string name="bridge_state_stopped">BRIDGE STOPPED</string>
+    <string name="notif_channel_name">Serial Bridge Service</string>
+    <string name="notif_title_running">Serial Bridge Active</string>
+    <string name="notif_text_status">Serial: %1$s | Network: %2$s | VPN: %3$s</string>
+    <string name="action_start_bridge">Start Bridge</string>
+    <string name="action_stop_bridge">Stop Bridge</string>
+    <string name="action_restart_bridge">Restart</string>
+
+    <!-- KPI Metrics -->
+    <string name="kpi_serial_rx_tx">Serial I/O</string>
+    <string name="kpi_serial_value">RX %1$d B • TX %2$d B</string>
+    <string name="kpi_net_rx">Network RX</string>
+    <string name="kpi_net_tx">Network TX</string>
+    <string name="kpi_bytes_packets">%1$d B (%2$d pkts)</string>
+    <string name="kpi_active_peers">Active Peers</string>
+    <string name="kpi_peers_value">%1$d connected</string>
+    <string name="kpi_endpoint_summary">%1$s • :%2$d</string>
+
+    <!-- VPN / WireGuard Mode Selection -->
+    <string name="section_vpn_mode">Connection Mode (WireGuard)</string>
+    <string name="mode_without_wireguard">Without WireGuard (Direct Network)</string>
+    <string name="mode_with_wireguard">With WireGuard VPN</string>
+    <string name="vpn_status_label">Tunnel Status: %1$s</string>
+    <string name="vpn_status_disabled">Disabled (Direct Mode)</string>
+    <string name="vpn_status_down">Disconnected</string>
+    <string name="vpn_status_starting">Connecting…</string>
+    <string name="vpn_status_up">Connected (Tunnel Up)</string>
+    <string name="vpn_status_failed">Failed (%1$s)</string>
+    <string name="vpn_config_hint">Paste WireGuard [Interface] and [Peer] configuration (.conf)</string>
+    <string name="vpn_import_conf">Import .conf File</string>
+    <string name="vpn_generate_keys">Generate KeyPair</string>
+    <string name="vpn_save_config">Save Tunnel Config</string>
+    <string name="vpn_connect_now">Start Tunnel</string>
+    <string name="vpn_disconnect_now">Stop Tunnel</string>
+    <string name="vpn_generated_pubkey">Public Key: %1$s</string>
+    <string name="vpn_stats_format">VPN RX: %1$d KB | TX: %2$d KB</string>
+
+    <!-- Serial Device Section -->
+    <string name="section_serial_device">USB-Serial Port</string>
+    <string name="serial_scan_devices">Scan USB</string>
+    <string name="serial_no_devices">No USB-Serial adapter detected. Plug in an OTG serial cable to connect.</string>
+    <string name="serial_device_item">%1$s (VID:%2$d PID:%3$d)</string>
+    <string name="serial_permission_granted">Permission Ready</string>
+    <string name="serial_permission_needed">Tap to Connect</string>
+    <string name="serial_status_disconnected">Disconnected</string>
+    <string name="serial_status_connecting">Connecting…</string>
+    <string name="serial_status_connected">Connected (%1$s)</string>
+    <string name="serial_status_reconnecting">Reconnecting…</string>
+    <string name="serial_status_error">Port Error</string>
+    <string name="serial_baud_rate">Baud Rate (bps)</string>
+    <string name="serial_data_bits">Data Bits</string>
+    <string name="data_bits_7">7 Bits</string>
+    <string name="data_bits_8">8 Bits</string>
+    <string name="serial_stop_bits">Stop Bits</string>
+    <string name="serial_parity">Parity</string>
+    <string name="serial_flow_signals">Control Signals (DTR / RTS)</string>
+    <string name="serial_dtr">Assert DTR Signal</string>
+    <string name="serial_rts">Assert RTS Signal</string>
+    <string name="parity_none">None</string>
+    <string name="parity_odd">Odd</string>
+    <string name="parity_even">Even</string>
+    <string name="stop_bits_1">1</string>
+    <string name="stop_bits_1_5">1.5</string>
+    <string name="stop_bits_2">2</string>
+
+    <!-- Network Transport Section -->
+    <string name="section_network_transport">Network Transport Protocol</string>
+    <string name="transport_udp">UDP Bridge</string>
+    <string name="transport_tcp_server">TCP Server</string>
+    <string name="transport_tcp_client">TCP Client</string>
+    <string name="field_local_port">Local Listen Port</string>
+    <string name="field_remote_host">Remote Host / IP</string>
+    <string name="field_remote_port">Remote Port</string>
+    <string name="field_auto_start_boot">Auto-Start on System Boot</string>
+    <string name="save_settings">Apply &amp; Save Configuration</string>
+
+    <!-- Flexible Automation & Settings Tab -->
+    <string name="section_automation">Auto-Start &amp; Lifecycle Automation</string>
+    <string name="section_automation_desc">Configure when the serial bridge starts, connects, or stops automatically</string>
+    <string name="setting_auto_start_boot">Auto-start bridge on system boot</string>
+    <string name="setting_auto_start_boot_desc">Launch background service automatically when Android starts</string>
+    <string name="setting_auto_start_launch">Auto-start bridge when app opens</string>
+    <string name="setting_auto_start_launch_desc">Start bridging immediately upon opening the application</string>
+    <string name="setting_auto_connect_usb">Auto-connect on USB-Serial plug</string>
+    <string name="setting_auto_connect_usb_desc">Automatically open the serial port when a USB adapter is attached</string>
+    <string name="setting_stop_on_usb_detach">Stop bridge when USB is unplugged</string>
+    <string name="setting_stop_on_usb_detach_desc">Shut down background service automatically if the USB cable is removed</string>
+    <string name="setting_auto_connect_wg">Auto-start WireGuard tunnel with bridge</string>
+    <string name="setting_auto_connect_wg_desc">Bring up the VPN tunnel automatically when starting in WireGuard mode</string>
+
+    <string name="section_stability_power">Stability, Network Tuning &amp; Power</string>
+    <string name="setting_auto_reconnect">Auto-reconnect on connection drop</string>
+    <string name="setting_auto_reconnect_desc">Automatically retry serial or TCP client connections if interrupted</string>
+    <string name="setting_reconnect_interval">Reconnect Interval (Seconds)</string>
+    <string name="setting_connect_timeout">TCP Connect Timeout (Seconds)</string>
+    <string name="setting_udp_peer_timeout">UDP Peer Session Timeout (Seconds)</string>
+    <string name="setting_buffer_size">I/O Packet Buffer Size (Bytes)</string>
+    <string name="setting_tcp_nodelay">Low-Latency TCP Mode (TCP_NODELAY)</string>
+    <string name="setting_tcp_nodelay_desc">Disable Nagle buffering for real-time telemetry and serial streams</string>
+    <string name="setting_keep_cpu_awake">Keep CPU awake in background (WakeLock)</string>
+    <string name="setting_keep_cpu_awake_desc">Prevent Android sleep from throttling serial/network forwarding</string>
+    <string name="setting_keep_screen_on">Keep screen awake while app is open</string>
+    <string name="setting_keep_screen_on_desc">Prevent screen dimming while monitoring live diagnostics</string>
+
+    <string name="section_appearance_system">Visual Identity &amp; System</string>
+    <string name="setting_theme_mode">Interface Theme Mode</string>
+    <string name="theme_dark">Tactical Dark</string>
+    <string name="theme_light">Clean Light</string>
+    <string name="theme_system">System Default</string>
+    <string name="setting_max_logs">Max Retained Log Entries</string>
+    <string name="action_reset_defaults">Reset All Settings to Defaults</string>
+    <string name="msg_settings_reset">Default settings restored</string>
+    <string name="unit_seconds_format">%1$d s</string>
+    <string name="unit_bytes_format">%1$d B</string>
+    <string name="unit_lines_format">%1$d lines</string>
+
+    <!-- Statistics & Diagnostics -->
+    <string name="section_diagnostics">Live Traffic &amp; Diagnostics Console</string>
+    <string name="stats_serial_bytes">Serial RX: %1$d B | TX: %2$d B</string>
+    <string name="stats_network_bytes">Network RX: %1$d B (%2$d pkts) | TX: %3$d B (%4$d pkts)</string>
+    <string name="stats_active_clients">Connected Peers / Clients: %1$d</string>
+    <string name="clear_logs">Clear Console</string>
+    <string name="log_empty">No traffic events recorded yet.</string>
+    <string name="log_udp_bound">UDP listening on port %1$d</string>
+    <string name="log_tcp_client_connected">TCP client connected: %1$s:%2$d</string>
+    <string name="log_tcp_outbound_connected">TCP connected to %1$s:%2$d</string>
+    <string name="msg_settings_saved">Settings saved</string>
+    <string name="msg_wg_saved">WireGuard configuration saved</string>
+    <string name="msg_wg_invalid">Invalid WireGuard configuration</string>
+    <string name="msg_vpn_permission_denied">VPN permission denied by user</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_edit_wg_config">Edit / Import Config</string>
+    <string name="vpn_config_configured">Profile configured (%1$d chars)</string>
+    <string name="vpn_config_empty">No WireGuard profile configured yet</string>
+    <string name="serial_summary_signals">DTR: %1$s | RTS: %2$s</string>
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="log_udp_peer_learned">[UDP] Auto-learned peer: %1$s:%2$d (Active peers: %3$d)</string>
+    <string name="log_watchdog_serial_recovered">[WATCHDOG] Auto-reconnecting USB-Serial adapter (%1$s)…</string>
+    <string name="setting_udp_auto_learn">Auto-Learn Multi-Client UDP Peers</string>
+    <string name="setting_udp_auto_learn_desc">Automatically broadcast serial telemetry to all WireGuard / LAN peers that send packets to the local UDP port</string>
+    <string name="setting_connection_watchdog">Connection Watchdog (Auto-Heal Serial &amp; Socket)</string>
+    <string name="setting_connection_watchdog_desc">Periodically check USB-Serial adapter link and auto-recover if disconnected while bridge is active</string>
+    <string name="action_copy">Copy</string>
+    <string name="msg_copied_clipboard">Copied to clipboard</string>
+    <string name="action_backup_restore_json">Export / Import Full Profile (JSON)</string>
+    <string name="backup_sheet_title">Backup &amp; Restore Bridge Profile (JSON)</string>
+    <string name="backup_sheet_desc">Copy this JSON to back up all serial, network, and WireGuard settings, or paste a JSON profile below to restore.</string>
+    <string name="action_copy_json">Copy JSON</string>
+    <string name="action_import_json">Restore Profile</string>
+    <string name="msg_json_imported">Bridge profile restored successfully</string>
+    <string name="msg_json_invalid">Invalid JSON profile format</string>
+    <string name="net_local_lan_ip">Phone Local / LAN IP: %1$s</string>
+    <string name="net_wg_tunnel_ip">WireGuard Tunnel IP: %1$s</string>
+    <string name="net_none_placeholder">—</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left: Serial / USB Connector Housing -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M24,36C24,33.8 25.8,32 28,32H42C44.2,32 46,33.8 46,36V68C46,70.2 44.2,72 42,72H28C25.8,72 24,70.2 24,68V36Z" />
+    <!-- Serial Gold Pins -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M30,39h4v4h-4zM36,42h4v4h-4zM30,47h4v4h-4zM36,50h4v4h-4zM30,55h4v4h-4zM36,58h4v4h-4zM30,63h4v4h-4z" />
+
+    <!-- Center: Bidirectional Bridge Arrows -->
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M48,43H60V39L67,45L60,51V47H48V43Z" />
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M66,61H54V65L47,59L54,53V57H66V61Z" />
+
+    <!-- Right: Network Hub -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M68,36C68,33.8 69.8,32 72,32H80C82.2,32 84,33.8 84,36V64C84,66.2 82.2,68 80,68H72C69.8,68 68,66.2 68,64V36Z" />
+    <path
+        android:fillColor="#4DB6AC"
+        android:pathData="M73,39h6v4h-6zM73,47h6v4h-6z" />
+
+    <!-- WireGuard VPN Shield Badge in bottom-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,54L85,59V68C85,76.5 79.8,83.2 73,86C66.2,83.2 61,76.5 61,68V59L73,54Z" />
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M73,56L83,60.2V68C83,75.1 78.7,80.9 73,83.5C67.3,80.9 63,75.1 63,68V60.2L73,56Z" />
+    <!-- Shield Lock / Checkmark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71.2,74.2L67.4,70.4L69.2,68.6L71.2,70.6L76.8,65L78.6,66.8L71.2,74.2Z" />
+</vector>

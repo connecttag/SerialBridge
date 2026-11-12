@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left: Serial / USB Connector Housing -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M24,38C24,35.8 25.8,34 28,34H42C44.2,34 46,35.8 46,38V70C46,72.2 44.2,74 42,74H28C25.8,74 24,72.2 24,70V38Z" />
+    <!-- Serial Gold Pins (DB9/UART style) -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M30,41h4v4h-4zM36,44h4v4h-4zM30,49h4v4h-4zM36,52h4v4h-4zM30,57h4v4h-4zM36,60h4v4h-4zM30,65h4v4h-4z" />
+
+    <!-- Center: Bidirectional Serial Square Wave / Bridge Arrows -->
+    <!-- Top Arrow (TX: Serial -> Network) -->
+    <path
+        android:fillColor="#00897B"
+        android:pathData="M48,45H60V41L67,47L60,53V49H48V45Z" />
+    <!-- Bottom Arrow (RX: Network -> Serial) -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M66,63H54V67L47,61L54,55V59H66V63Z" />
+
+    <!-- Digital Pulse Line below -->
+    <path
+        android:strokeColor="#00897B"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M34,79H44V74H50V79H56V74H62V79H74" />
+
+    <!-- Right: Network Node / IP Hub -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M68,38C68,35.8 69.8,34 72,34H80C82.2,34 84,35.8 84,38V70C84,72.2 82.2,74 80,74H72C69.8,74 68,72.2 68,70V38Z" />
+    <!-- Network Signal LEDs -->
+    <path
+        android:fillColor="#4DB6AC"
+        android:pathData="M73,41h6v4h-6zM73,49h6v4h-6z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M73,57h6v4h-6zM73,65h6v4h-6z" />
+</vector>
